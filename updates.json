@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:41:40Z",
+  "generatedAt": "2026-12-02T10:46:48Z",
   "updateCount": 353,
   "products": [
     "Entra",
@@ -2349,20 +2349,6 @@
       "sourceType": "Microsoft Learn"
     },
     {
-      "id": "ffbb9170a80f251a528e",
-      "product": "Defender",
-      "title": "Upcoming deprecation of the Machines should have a vulnerability assessment solution recommendation",
-      "summary": "September 23, 2026 As part of the transition to individual recommendations, the Machines should have a vulnerability assessment solution recommendation will be deprecated on December 14, 2026. Customers should use individual recommendations in Microsoft Defender for Cloud to review and manage vulnerability assessment coverage. For more information, see…",
-      "whyItMatters": "An existing feature or workflow is being removed or replaced, so check whether your environment still uses it.",
-      "publishedDate": "2026-09-01",
-      "releaseStatus": null,
-      "changeType": "Retirement",
-      "actionRequired": true,
-      "sourceUrl": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes#upcoming-deprecation-of-the-machines-should-have-a-vulnerability-assessment-solution-recommendation",
-      "sourceName": "Microsoft Defender for Cloud",
-      "sourceType": "Microsoft Learn"
-    },
-    {
       "id": "2d544620c3ca43d1a4d2",
       "product": "Defender",
       "title": "AWS GuardDuty coverage status is now shown on the S3 asset page",
@@ -2387,6 +2373,20 @@
       "changeType": "New feature",
       "actionRequired": false,
       "sourceUrl": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes#general-availability-of-defender-for-cosmos-db-in-azure-government-cloud",
+      "sourceName": "Microsoft Defender for Cloud",
+      "sourceType": "Microsoft Learn"
+    },
+    {
+      "id": "ffbb9170a80f251a528e",
+      "product": "Defender",
+      "title": "Upcoming deprecation of the Machines should have a vulnerability assessment solution recommendation",
+      "summary": "September 23, 2026 As part of the transition to individual recommendations, the Machines should have a vulnerability assessment solution recommendation will be deprecated on December 14, 2026. Customers should use individual recommendations in Microsoft Defender for Cloud to review and manage vulnerability assessment coverage. For more information, see…",
+      "whyItMatters": "An existing feature or workflow is being removed or replaced, so check whether your environment still uses it.",
+      "publishedDate": "2026-09-01",
+      "releaseStatus": null,
+      "changeType": "Retirement",
+      "actionRequired": true,
+      "sourceUrl": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes#upcoming-deprecation-of-the-machines-should-have-a-vulnerability-assessment-solution-recommendation",
       "sourceName": "Microsoft Defender for Cloud",
       "sourceType": "Microsoft Learn"
     },
