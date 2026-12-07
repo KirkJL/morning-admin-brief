@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T07:57:25Z",
-  "updateCount": 393,
+  "generatedAt": "2026-12-07T19:42:26Z",
+  "updateCount": 394,
   "products": [
     "Entra",
     "Intune",
@@ -263,16 +263,16 @@
       "sourceType": "Microsoft Learn"
     },
     {
-      "id": "e0b7453dbc528cf0000e",
+      "id": "14dadc7ab11a7c397106",
       "product": "Intune",
-      "title": "Configure evaluation frequency for custom compliance scripts on Windows and macOS",
-      "summary": "Microsoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows and macOS devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use. Applies to:…",
+      "title": "Configure evaluation frequency for custom compliance scripts on Windows",
+      "summary": "Microsoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use. Applies to: Windows",
       "whyItMatters": "This may affect device compliance policies, reporting or how access decisions are made.",
       "publishedDate": "2026-12-07",
       "releaseStatus": null,
       "changeType": "Update",
       "actionRequired": false,
-      "sourceUrl": "https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/whats-new#configure-evaluation-frequency-for-custom-compliance-scripts-on-windows-and-macos",
+      "sourceUrl": "https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/whats-new#configure-evaluation-frequency-for-custom-compliance-scripts-on-windows",
       "sourceName": "Microsoft Intune - What's new",
       "sourceType": "Microsoft Learn"
     },
@@ -1044,6 +1044,20 @@
       "actionRequired": false,
       "sourceUrl": "https://learn.microsoft.com/en-us/intune/whats-new/in-development#intune-moving-to-support-android-10-and-later-for-user-based-management-methods-in-october-2024",
       "sourceName": "Microsoft Intune - In development",
+      "sourceType": "Microsoft Learn"
+    },
+    {
+      "id": "e0b7453dbc528cf0000e",
+      "product": "Intune",
+      "title": "Configure evaluation frequency for custom compliance scripts on Windows and macOS",
+      "summary": "Microsoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows and macOS devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use. Applies to:…",
+      "whyItMatters": "This may affect device compliance policies, reporting or how access decisions are made.",
+      "publishedDate": "2026-12-07",
+      "releaseStatus": null,
+      "changeType": "Update",
+      "actionRequired": false,
+      "sourceUrl": "https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/whats-new#configure-evaluation-frequency-for-custom-compliance-scripts-on-windows-and-macos",
+      "sourceName": "Microsoft Intune - What's new",
       "sourceType": "Microsoft Learn"
     },
     {
