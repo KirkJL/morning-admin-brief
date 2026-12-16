@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:35:48Z",
+  "generatedAt": "2026-12-16T11:42:31Z",
   "updateCount": 396,
   "products": [
     "Entra",
@@ -20,7 +20,7 @@
       "type": "RSS",
       "url": "https://learn.microsoft.com/api/search/rss?search=%22What%27s%20new%20in%20Microsoft%20Intune%22&locale=en-us",
       "status": "ok",
-      "entries": 27
+      "entries": 26
     },
     {
       "name": "Microsoft Intune In Development RSS",
