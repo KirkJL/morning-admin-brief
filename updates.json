@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T13:54:24Z",
-  "updateCount": 397,
+  "generatedAt": "2026-12-23T18:57:55Z",
+  "updateCount": 398,
   "products": [
     "Entra",
     "Intune",
@@ -1100,6 +1100,20 @@
       "actionRequired": false,
       "sourceUrl": "https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/whats-new#configure-evaluation-frequency-for-custom-compliance-scripts-on-windows-and-macos",
       "sourceName": "Microsoft Intune - What's new",
+      "sourceType": "Microsoft Learn"
+    },
+    {
+      "id": "ecc90e6eb92ed102904f",
+      "product": "Defender",
+      "title": "Defender for SQL on Machines protection based on Microsoft Monitoring Agent (MMA) retirement",
+      "summary": "December 23, 2026 On February 23, 2027 , MMA-based protection retires only for the Defender for SQL on Machines plan in Azure Public and Azure Government clouds. If your non-Azure SQL Server instances are protected through MMA, connect each affected machine to Azure Arc before that date to keep protection. Otherwise, protection and billing under this plan…",
+      "whyItMatters": "An existing feature or workflow is being removed or replaced, so check whether your environment still uses it.",
+      "publishedDate": "2026-12-01",
+      "releaseStatus": null,
+      "changeType": "Retirement",
+      "actionRequired": true,
+      "sourceUrl": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes#defender-for-sql-on-machines-protection-based-on-microsoft-monitoring-agent-mma-retirement",
+      "sourceName": "Microsoft Defender for Cloud",
       "sourceType": "Microsoft Learn"
     },
     {
